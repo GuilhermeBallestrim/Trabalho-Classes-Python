@@ -9,7 +9,7 @@ os.system('cls')
 login()
 while True:
     os.system('cls')
-    print("Escolha sua opção:\n1 - Cadastro de Animais\n2 - Listar todos os animais da base de dados\n3 - Atualizar Cadastro de Animais")
+    print("Escolha sua opção:\n1 - Cadastro de Animais\n2 - Listar todos os animais da base de dados\n3 - Visualizar Cadastro de Animais e seus IDs")
     cho=int(input("\nEscolha sua opção\n---> "))
     if cho == 1:
         an=input("\nQual a raça do animal? (Gato, Cachorro, Coelho)\n---> ")
@@ -99,4 +99,5 @@ while True:
         for i, a in enumerate(animais):
             time.sleep(0.2)
             print(f"[{i}] {a.getNome()} - {a.getEspecie()}")
+
         os.system('pause')
